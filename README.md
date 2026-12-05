@@ -14,14 +14,14 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[ramturbm.moltora.com](https://ramturbm.moltora.com/)** |
-| **Full URL** | `https://ramturbm.moltora.com/` |
+| **Direct link** | **[ramturbm.agikol.xyz](https://ramturbm.agikol.xyz/)** |
+| **Full URL** | `https://ramturbm.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[ramturbm.moltora.com](https://ramturbm.moltora.com/)** in your browser
+1. Open **[ramturbm.agikol.xyz](https://ramturbm.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
